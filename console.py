@@ -15,6 +15,8 @@ from models.place import Place
 from models.review import Review
 
 
+import utils.transport
+import utils.session
 class HBNBCommand(cmd.Cmd):
     """This is the class definition for the command interpreter"""
 
